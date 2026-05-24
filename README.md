@@ -173,3 +173,4 @@ Department of Information Science and Engineering
 ## 📜 License
 
 This project is developed for academic and educational purposes.
+# ai-resume-screening
